@@ -1,0 +1,52 @@
+[style]
+# Base style
+based_on_style = google
+
+# Line length
+column_limit = 120
+
+# Indentation
+indent_width = 4
+use_tabs = false
+continuation_indent_width = 4
+
+# Import sorting
+split_before_logical_operator = true
+
+# Alignment and continuation
+continuation_align_style = SPACE
+
+# Brackets and parentheses
+coalesce_brackets = true
+dedent_closing_brackets = true
+
+# Function definitions - multiline arguments configuration
+# Each parameter on its own line
+split_before_first_argument = true
+split_arguments_when_comma_terminated = true
+
+# Closing bracket dedented (aligned with 'def')
+dedent_closing_brackets = true
+align_closing_bracket_with_visual_indent = false
+
+# Allow trailing commas
+allow_split_before_default_or_named_assigns = true
+
+# Dictionary formatting
+each_dict_entry_on_separate_line = true
+force_multiline_dict = true
+indent_dictionary_value = true
+
+# List Formatting
+split_all_top_level_comma_separated_values = false
+
+# Blank lines
+blank_line_before_nested_class_or_def = true
+blank_line_before_class_docstring = true
+
+# Comments
+spaces_before_comment = 2
+
+# Additional Google style settings
+split_before_named_assigns = true
+split_complex_comprehension = true
